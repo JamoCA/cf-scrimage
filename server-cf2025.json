@@ -1,0 +1,19 @@
+{
+    "name":"cf-scrimage-cf2025",
+    "app":{
+        "cfengine":"adobe@2025"
+    },
+    "web":{
+        "host":"0.0.0.0",
+        "http":{
+            "port":8795
+        },
+        "directoryBrowsing":true
+    },
+    "JVM":{
+        "javaVersion":"openjdk21_jre",
+        "heapSize":512,
+        "args":"--add-opens=java.desktop/javax.imageio=ALL-UNNAMED --add-opens=java.desktop/javax.imageio.stream=ALL-UNNAMED --add-opens=java.desktop/javax.imageio.metadata=ALL-UNNAMED --add-opens=java.desktop/javax.imageio.spi=ALL-UNNAMED --add-opens=java.desktop/java.awt=ALL-UNNAMED --add-opens=java.desktop/java.awt.image=ALL-UNNAMED --add-opens=java.desktop/java.awt.color=ALL-UNNAMED --add-opens=java.desktop/sun.awt.image=ALL-UNNAMED --add-opens=java.desktop/com.sun.imageio.plugins.png=ALL-UNNAMED --add-opens=java.desktop/com.sun.imageio.plugins.jpeg=ALL-UNNAMED --add-opens=java.desktop/com.sun.imageio.plugins.gif=ALL-UNNAMED --add-opens=java.desktop/com.sun.imageio.plugins.bmp=ALL-UNNAMED --add-opens=java.desktop/com.sun.imageio.plugins.wbmp=ALL-UNNAMED --add-opens=java.desktop/com.sun.imageio.plugins.tiff=ALL-UNNAMED --add-opens=java.desktop/com.sun.imageio.spi=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED"
+    },
+	"profile":"development"
+}

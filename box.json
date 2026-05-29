@@ -1,0 +1,43 @@
+{
+    "name": "cf-scrimage",
+    "version": "0.1.0",
+    "author": "James Moberg <james@sunstarmedia.com>",
+    "location": "",
+    "slug": "cf-scrimage",
+    "shortDescription": "CFML wrapper for the Scrimage Java image library with capability-gated optional features (WebP, filters, extra formats)",
+    "type": "modules",
+    "homepage": "https://github.com/JamoCA/cf-scrimage",
+    "documentation": "https://github.com/JamoCA/cf-scrimage#readme",
+    "repository": {
+        "type": "git",
+        "URL": "https://github.com/JamoCA/cf-scrimage"
+    },
+    "bugs": "https://github.com/JamoCA/cf-scrimage/issues",
+    "keywords": ["image","resize","crop","watermark","rotate","webp","filter","scrimage","java"],
+    "engines": [
+        { "type": "adobe", "version": ">=2016.0.0" },
+        { "type": "lucee", "version": ">=5.0.0" },
+        { "type": "boxlang", "version": ">=1.0.0" }
+    ],
+    "ignore": [
+        ".git*",
+        ".env",
+        ".cfformat.json",
+        ".engine/",
+        ".bx-server/",
+        ".boxr/",
+        ".idea/",
+        ".vscode/",
+        "_sysinfo/",
+        "/index.cfm",
+        ".DS_Store",
+        "Thumbs.db",
+        "tests/",
+        "demo*.cfm",
+        "demo-images/",
+        "demo-output/",
+        "server*.json",
+        "docs/",
+        "lib/"
+    ]
+}

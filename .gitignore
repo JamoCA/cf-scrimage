@@ -1,0 +1,16 @@
+lib/
+.engine/
+.bx-server/
+.boxr/
+.idea/
+.vscode/
+_sysinfo/
+.DS_Store
+Thumbs.db
+demo-output/
+tests/test-images/
+tests/test-output/
+/index.cfm
+.env
+*.log
+C:temp*.html

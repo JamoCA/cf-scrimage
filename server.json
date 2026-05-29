@@ -1,0 +1,19 @@
+{
+    "name":"cf-scrimage-acf",
+    "app":{
+        "cfengine":"adobe@2021"
+    },
+    "web":{
+        "host":"0.0.0.0",
+        "http":{
+            "port":8790
+        },
+        "directoryBrowsing":true
+    },
+    "JVM":{
+        "javaVersion":"openjdk11_jre",
+        "heapSize":512
+    },
+    "noOpen":true,
+	"profile":"development"
+}
